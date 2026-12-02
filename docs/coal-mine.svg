@@ -13,7 +13,7 @@
   <text x="170" y="142" fill="#aab3bd" text-anchor="middle">pays; tier disclosed</text>
   <text x="56" y="164" fill="#e6edf3">Provider-Funded,</text>
   <text x="56" y="180" fill="#e6edf3">Implementor-Funded, or</text>
-  <text x="56" y="196" fill="#e6edf3">PESA-Governed (PP-SPEC-025)</text>
+  <text x="56" y="196" fill="#e6edf3">PESA-Governed (Section 6.6)</text>
   <text x="56" y="212" fill="#e6edf3">No seam. Sees nothing early.</text>
   <rect x="340" y="100" width="300" height="120" rx="6" fill="#161b22" stroke="#79c0ff"/>
   <text x="490" y="124" fill="#79c0ff" font-weight="bold" text-anchor="middle">Implementor</text>

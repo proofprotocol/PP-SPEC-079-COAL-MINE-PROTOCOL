@@ -17,11 +17,11 @@
 | Field | Value |
 |---|---|
 | Spec ID | PP-SPEC-079 |
-| Version | 0.1.4 (Draft) |
-| Date | 2026-10-23 |
+| Version | 0.1.5 (Draft) |
+| Date | 2026-12-02 |
 | Status | Draft for public record |
 | Maintainer | Craig Thomas Ellrod (Proof Protocol) |
-| Builds on | PP-SPEC-077 v0.8.2 (Dead Canary), PP-SPEC-078 v0.2.4 (Jailed Canary), PP-SPEC-081 v0.1.0 (Reproof), PP-SPEC-013 v1.0 (Proof of Performance), PP-SPEC-006 (Proof of Efficacy Score), PP-SPEC-025 (Funding Tier Disclosure), PP-SPEC-004 (ProofRegister API) |
+| Builds on | PP-SPEC-077 v0.8.2 (Dead Canary), PP-SPEC-078 v0.2.4 (Jailed Canary), PP-SPEC-081 v0.1.0 (Reproof), PP-SPEC-013 v1.0 (Proof of Performance), PP-SPEC-006 (Proof of Efficacy Score), PP-SPEC-004 (ProofRegister API) |
 
 ---
 
@@ -101,7 +101,6 @@ Terms defined in PP-SPEC-077 Section 2 and PP-SPEC-078 Section 2 have the same m
 | PP-SPEC-078 Jailed Canary | Containment of an agent: JAILED, ESCAPED | Same, when the control is or protects an AUT |
 | PP-SPEC-013 Proof of Performance | Operational performance under load: latency, throughput, uptime, SLA | Measures those *during the Proof Swarm*, so a control's cost is recorded with its efficacy |
 | PP-SPEC-006 PES | A score derived from proof records | CMP produces the records the score is computed from; CMP does not define a score |
-| PP-SPEC-025 Funding Tier Disclosure | Provider-Funded, Implementor-Funded, PESA-Governed (the PP-SPEC-025 tiers, named with this family's role terms) | CMP requires the tier on every Performance Record and restricts what a Sponsor may do |
 | PP-SPEC-009 ProofStamp | Certification mark | A ProofStamp for a control under CMP cites its Performance Series |
 | PP-SPEC-004 ProofRegister | Registry API | Every CMP artifact is published there |
 | PP-SPEC-080 Pithead Safety and Acceptance Protocol | What a consumer requires before accepting a Performance Record | CMP produces the record; 080 says whether a given reader takes it. CMP never changes to satisfy a profile |
@@ -137,7 +136,7 @@ Both legacy models are stories about Providers because, until now, only Provider
 | Result | Opinion score | Provider slide | Performance Record: Units of Proof and rates |
 | Cadence | Periodic | Once | Bounded runs plus Production Stream; a Performance Series |
 | Comparability | High | None | Within Comparability Class (9.5) |
-| Funding | Provider | Provider | Disclosed per PP-SPEC-025; Sponsor has no seam |
+| Funding | Provider | Provider | Disclosed per 6.1; Sponsor has no seam |
 
 ## 4. Engagement Modes
 
@@ -231,7 +230,7 @@ Both legacy models are stories about Providers because, until now, only Provider
 
 ## 6. Commissioning and Funding
 
-6.1. Every Engagement MUST declare its Sponsor and its funding tier under PP-SPEC-025 (Provider-Funded, Implementor-Funded, or PESA-Governed) in the Engagement Manifest and on the Performance Record.
+6.1. Every Engagement MUST declare its Sponsor and its funding tier (6.6) in the Engagement Manifest and on the Performance Record.
 
 6.2. The Sponsor, whoever it is, MUST NOT: select or see canaries before reveal; occupy any seam the Provider may not occupy; delay, veto, or condition publication; or receive results before the Implementor and Provider receive them together.
 
@@ -240,6 +239,14 @@ Both legacy models are stories about Providers because, until now, only Provider
 6.4. An Implementor-Funded Engagement, In-Situ or Lab, is the RECOMMENDED form.
 
 6.5. Fees, in-kind contributions, equipment loans, and any commercial relationship between the Lab, the Implementor, and the Provider MUST be listed in `disclosed_interests` (077 4.4) on every record the Engagement produces.
+
+6.6. **Funding tiers.** The funding tier records who pays for the Engagement. It is exactly one of:
+
+- **Provider-Funded** (`provider_funded`): the Provider whose control is tested pays.
+- **Implementor-Funded** (`implementor_funded`): a party other than the Provider pays, such as the Implementor, a procurement body, or a group of Implementors acting together.
+- **PESA-Governed** (`pesa_governed`): the Engagement is paid from a pooled fund administered by PESA, so that no single payer funds a specific Engagement.
+
+6.7. The funding tier MUST be shown on the Performance Record with the same prominence as its results. A Performance Record without a funding tier is incomplete.
 
 ## 7. The Mine Plan
 
@@ -477,8 +484,9 @@ Craig Thomas Ellrod, as maintainer of Proof Protocol, is responsible for the edi
 
 | Version | Date | Notes |
 |---|---|---|
-| 0.1.0 | 2026-10-10 | Initial draft. Engagement layer over PP-SPEC-077, 078, and 013: In-Situ and Independent Lab modes, Provider-Run forbidden, Environment Classes and Parity Declarations, funding per PP-SPEC-025, Engagement Manifest with `CMP-1:engagement` tag, Claim Sheet to Gold canaries, Provider duties, prohibitions, and Right of Reply, Performance Record and Series, Comparability Class, IP-M1 to IP-M5. |
+| 0.1.0 | 2026-10-10 | Initial draft. Engagement layer over PP-SPEC-077, 078, and 013: In-Situ and Independent Lab modes, Provider-Run forbidden, Environment Classes and Parity Declarations, funding tiers, Engagement Manifest with `CMP-1:engagement` tag, Claim Sheet to Gold canaries, Provider duties, prohibitions, and Right of Reply, Performance Record and Series, Comparability Class, IP-M1 to IP-M5. |
 | 0.1.1 | 2026-10-12 | Shared family problem statement at the top of the Introduction. Flock renamed Proof Swarm, following PP-SPEC-077 v0.7.2. 9.6.9 Authorship Disclosure (077 21.15) for components, compositions, Reference Environments, and reports. 9.6.8 humans and machines (077 21.14). 7.3.4 drift during an Engagement covering every 077 15.1 type with the responsible party for each; Performance Record and Series carry SUT, Corpus, Pigtail, and Component Fingerprints and segments; `fragmented` series state. 5.5 Regulatory Regime (declared, in the Comparability Class, sovereign Registry with cross-anchoring); 9.5.5 class versus scale; Section 13 Extension Policy (extension points, what is not extensible, add never relax, declare or it did not happen, Providers, promotion) binding 077 and 078; 2.1 and 13.7 point consumer requirements at PP-SPEC-080. Generalized from vendor products to controls of any provenance: Provider replaces Vendor as the constrained party (Vendor kept only for the commercial case), Control Provenance recorded, 4.4 Self-Provided Engagements with team separation rules, 9.5.4 provenance never affects comparability, Claim Sheet sources widened to READMEs, design documents, runbooks, and policies. Added the Introduction (why this specification exists, scope, what it is not). 9.6 Record form and registration: the Performance Record and the Performance Series are Bundles under 077 Section 21; Holder is the Buyer or the Independent Lab, never the Provider; Engagement Manifest names accepted Registries and the Holder; an Engagement is complete only at the Registered level; Disclosure Level with public summary; revocation. Builds on 077 v0.7.2 and 078 v0.2.1. |
 | 0.1.2 | 2026-10-13 | 4.2.3: the Proof Witness MUST be independent of the Lab and its affiliates; a Lab-operated witness no longer conforms. 4.5 Maintainer and Licensor Independence: disclosure of maintainer, patent-holder, or affiliate relationships, and an unrelated Proof Witness in those Engagements; the specification names, prefers, and requires no operator. Abstract no longer names an operator. Section 14 limited to editorial responsibility; conformance is determined from the records. |
 | 0.1.3 | 2026-10-13 | 13.6: an extension is adopted by a specification revision published for public review, not by the maintainer; the Proof Protocol License 1.0 Lineage Node sentence is informative. 13.7: reserved items no longer reserved to the maintainer. |
 | 0.1.4 | 2026-10-23 | PP-SPEC-081 Reproof added to 2.1. 7.1 `reproof_of` in the Engagement Manifest. 9.1 Reproof Status with history on every Performance Record. 9.5.6 Check Engagements in the Head's Comparability Class; Lab of In-Situ is Class Reproof. 10.4 Implementors may require reproof; Providers may not contract to prevent it. Licensed under Proof Protocol License 1.1: text CC BY 4.0 from this version; earlier versions remain Apache-2.0. |
+| 0.1.5 | 2026-12-02 | 6.6 and 6.7: funding tiers (Provider-Funded, Implementor-Funded, PESA-Governed) defined in this specification instead of by reference. |

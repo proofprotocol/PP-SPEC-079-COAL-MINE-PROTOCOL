@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.5 (2026-12-02)
+- 6.6 and 6.7: funding tiers Provider-Funded, Implementor-Funded and PESA-Governed are defined in this specification instead of by reference. 2.1, 4, 6.1, the Engagement Manifest schema, the glossary, the conformance checklist and the diagram point to 6.6.
+
 ## 0.1.4 (2026-10-23)
 - 2.1: PP-SPEC-081 Reproof row.
 - 7.1: `reproof_of` in the Engagement Manifest for Check and Umpire Engagements.
@@ -47,7 +50,7 @@
 - Initial draft of the Coal Mine Protocol: the engagement layer over PP-SPEC-077, 078, and 013
 - Two Engagement Modes, In-Situ and Independent Lab; Vendor-Run forbidden
 - Environment Classes (production, pre-production, qa, development, lab-replica) and Parity Declarations; Reference Environments for Lab Mode
-- Funding and Sponsor rules per PP-SPEC-025; Sponsor has no seam
+- Funding and Sponsor rules; Sponsor has no seam
 - Engagement Manifest, hashed with `CMP-1:engagement`, anchored, with a publication commitment
 - Mine Plan: per-profile Bounded runs, 078 where an agent is involved, 013 windows during flock load, Production Stream for in-situ production
 - Claim Sheet: every vendor claim becomes a Gold canary or a Performance Specification

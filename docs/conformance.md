@@ -15,7 +15,7 @@
 
 ## Funding (SPEC 6)
 
-- [ ] Sponsor and PP-SPEC-025 funding tier on the manifest and the record
+- [ ] Sponsor and funding tier (Section 6) on the manifest and the record
 - [ ] Sponsor sees no canaries before reveal, occupies no forbidden seam, cannot delay or veto publication
 - [ ] All fees, in-kind contributions, and commercial relationships in disclosed_interests
 

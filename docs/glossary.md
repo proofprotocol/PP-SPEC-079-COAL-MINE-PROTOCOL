@@ -22,5 +22,5 @@
 | **Performance Record** | The published result of one engagement: every run's URIs, all outcomes and rates, claims graded, operational metrics under load, fingerprints, parity, funding, reply, and a one-paragraph summary of what it does and does not prove. |
 | **Performance Series** | A product's records over time, keyed by fingerprint, marked live or stale. |
 | **Comparability Class** | Profile + Mine Plan version + environment class + parity class. Records compare only within one. |
-| **Sponsor** | Whoever pays. Disclosed per PP-SPEC-025. Has no seam. |
+| **Sponsor** | Whoever pays. Disclosed per Section 6. Has no seam. |
 | **IP-M1 to IP-M5** | The seams CMP adds: Commissioning Party, Environment Provider, Claim Sheet Intake, Operational Meter, Record Assembler. |

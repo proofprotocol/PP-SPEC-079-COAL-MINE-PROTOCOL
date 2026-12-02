@@ -75,7 +75,7 @@
         "implementor_funded",
         "pesa_governed"
       ],
-      "description": "PP-SPEC-025"
+      "description": "Funding tier, PP-SPEC-079 Section 6.6"
     },
     "parity_declaration_hash": {
       "type": [
