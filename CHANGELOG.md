@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 (CC BY 4.0 release)
+- LICENSE.md A6: the Apache-to-CC BY cut-over for each Specification is its first CC BY 4.0 release named in CHANGELOG.md, not a single date.
+
 ## 0.1.6 (2026-12-02)
 - 13.6 and its table: enrichments point to Proof Protocol License 1.1 Parts A4 and A5 (contribution, and contributor named beneath the original inventor in NOTICE.md). The reference to a Section E Lineage Node, which no license version contains, is removed.
 
