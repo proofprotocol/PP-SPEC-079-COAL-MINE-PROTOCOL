@@ -244,7 +244,7 @@ Both legacy models are stories about Providers because, until now, only Provider
 
 - **Provider-Funded** (`provider_funded`): the Provider whose control is tested pays.
 - **Implementor-Funded** (`implementor_funded`): a party other than the Provider pays, such as the Implementor, a procurement body, or a group of Implementors acting together.
-- **PESA-Governed** (`pesa_governed`): the Engagement is paid from a pooled fund administered by PESA, so that no single payer funds a specific Engagement.
+- **PESA-Governed** (`pesa_governed`): the Engagement is paid from a pooled fund administered by PESA once PESA is formed, so that no single payer funds a specific Engagement.
 
 6.7. The funding tier MUST be shown on the Performance Record with the same prominence as its results. A Performance Record without a funding tier is incomplete.
 
