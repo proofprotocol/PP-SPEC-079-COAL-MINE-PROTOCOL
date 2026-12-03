@@ -17,7 +17,7 @@
 | Field | Value |
 |---|---|
 | Spec ID | PP-SPEC-079 |
-| Version | 0.1.5 (Draft) |
+| Version | 0.1.6 (Draft) |
 | Date | 2026-12-02 |
 | Status | Draft for public record |
 | Maintainer | Craig Thomas Ellrod (Proof Protocol) |
@@ -448,7 +448,7 @@ This section says where the specifications in this family may be extended, by wh
 | Reference Environments (5.4) | Independent Labs, sector bodies | Publish with Component Fingerprint to the Registry | Defines its own class |
 | Escape vectors (078 Section 13) | Containment researchers, Providers | `x-` vectors added to the suite; ES-01 to ES-09 stay mandatory | Reported separately from the mandatory nine |
 | Pithead Safety and Acceptance Protocol (PP-SPEC-080) | Insurers, regulators, Implementors, sector bodies | Publish a profile; a profile never changes a record, only whether a reader accepts it | None |
-| Enrichments (Proof Protocol License 1.0 Section E) | Anyone adding a method, profile, suite, or text | Lineage Node, countersigned by the root | Governed by the license, not by this section |
+| Enrichments (Proof Protocol License 1.1, Parts A4 and A5) | Anyone adding a method, profile, suite, or text | Contribution under A4; contributor named beneath the original inventor in NOTICE.md (A5) | Governed by the license, not by this section |
 
 ### 13.2. What is not extensible
 
@@ -470,7 +470,7 @@ A Provider's place is the Integration Points and the `extensions.<provider>` obj
 
 An `x-` value, profile, composition, or vector that three independent Engagements have declared MAY be proposed for adoption. It is adopted by a specification revision published for public review, and the prefix is dropped.
 
-*Informative:* where the proposer holds a Proof Protocol License 1.0 Section E Lineage Node for an adopted item, adoption recognizes that node.
+*Informative:* where the proposer contributed an adopted item under Proof Protocol License 1.1 Part A4, adoption records the proposer beneath the original inventor in NOTICE.md (Part A5).
 
 ### 13.7. Reserved
 
@@ -490,3 +490,4 @@ Craig Thomas Ellrod, as maintainer of Proof Protocol, is responsible for the edi
 | 0.1.3 | 2026-10-13 | 13.6: an extension is adopted by a specification revision published for public review, not by the maintainer; the Proof Protocol License 1.0 Lineage Node sentence is informative. 13.7: reserved items no longer reserved to the maintainer. |
 | 0.1.4 | 2026-10-23 | PP-SPEC-081 Reproof added to 2.1. 7.1 `reproof_of` in the Engagement Manifest. 9.1 Reproof Status with history on every Performance Record. 9.5.6 Check Engagements in the Head's Comparability Class; Lab of In-Situ is Class Reproof. 10.4 Implementors may require reproof; Providers may not contract to prevent it. Licensed under Proof Protocol License 1.1: text CC BY 4.0 from this version; earlier versions remain Apache-2.0. |
 | 0.1.5 | 2026-12-02 | 6.6 and 6.7: funding tiers (Provider-Funded, Implementor-Funded, PESA-Governed) defined in this specification instead of by reference. |
+| 0.1.6 | 2026-12-02 | 13.6 and its table: enrichments point to Proof Protocol License 1.1 Parts A4 and A5; the reference to a Section E Lineage Node, which no license version contains, is removed. |

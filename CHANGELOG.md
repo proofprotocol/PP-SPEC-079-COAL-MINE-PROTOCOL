@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.1.6 (2026-12-02)
+- 13.6 and its table: enrichments point to Proof Protocol License 1.1 Parts A4 and A5 (contribution, and contributor named beneath the original inventor in NOTICE.md). The reference to a Section E Lineage Node, which no license version contains, is removed.
+
 ## 2026-12-02 (licensing)
 - LICENSE.md: editorial correction. A2(d) refers to PATENT-SCHEDULE.md only; third-party notices are distributed with the Software. No change to any grant.
 - TRADEMARKS.md added: the Mark Usage Policy that LICENSE.md A3 and C7 refer to.
